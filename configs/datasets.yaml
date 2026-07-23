@@ -1,0 +1,69 @@
+version: 1
+datasets:
+  cwq:
+    train:
+      path: /home/ubuntu/research/hdd01/QADatasets/CWQ/ComplexWebQuestions_train.json
+      format: cwq
+      role: train
+      sha256: 5d88a0b20afadcff10b275113074068b086871fa6698a68022d2dc40ce75d10e
+      sample_count: 27639
+      formal_query_access: true
+      answer_access: true
+    dev:
+      path: /home/ubuntu/research/hdd01/QADatasets/CWQ/ComplexWebQuestions_dev.json
+      format: cwq
+      role: validation
+      sha256: 9f57bb8744b8a646b2c16cf555e72b75e70b334b3dba7205e78baf69658f741d
+      sample_count: 3519
+      formal_query_access: true
+      answer_access: true
+    test:
+      path: /home/ubuntu/research/hdd01/QADatasets/CWQ/ComplexWebQuestions_test_with_answers.json
+      format: cwq
+      role: test
+      sha256: f3857e2c7b79ba46e877e19a5ebddf92763341723d10d0984fc0791cb3579074
+      sample_count: 3531
+      formal_query_access: true
+      answer_access: true
+  webqsp:
+    train:
+      path: /home/ubuntu/research/ssd/BeiqiLi/202607/RJE/data/datasets/WebQSP/data/WebQSP.train.json
+      format: webqsp
+      role: train
+      sha256: a01f87fa7808d2e90ccdf758b8eefbb882f3f92a8f386058ad6fd153c1589ed0
+      sample_count: 3098
+      formal_query_access: true
+      answer_access: true
+    test:
+      path: /home/ubuntu/research/hdd01/QADatasets/WebQSP/WebQSP.test.json
+      format: webqsp
+      role: test
+      sha256: 856f50eb1ede43b799b10ddd0a980e72c88475b1a2259491af57e5db410ded52
+      sample_count: 1639
+      formal_query_access: true
+      answer_access: true
+  grailqa:
+    train:
+      path: /home/ubuntu/research/hdd01/QADatasets/GrailQA_v1.0/grailqa_v1.0_train.json
+      format: grailqa
+      role: train
+      sha256: ee4a439b76d9146ed7841d0afada187e1a9f344153f519521dc73957b47e6fb1
+      sample_count: 44337
+      formal_query_access: true
+      answer_access: true
+    dev:
+      path: /home/ubuntu/research/hdd01/QADatasets/GrailQA_v1.0/grailqa_v1.0_dev.json
+      format: grailqa
+      role: validation
+      sha256: 55f3c2f937fee12bde3242247f5a06c6d595a898aa291b62fd3c2abf502f748c
+      sample_count: 6763
+      formal_query_access: true
+      answer_access: true
+    test_public:
+      path: /home/ubuntu/research/hdd01/QADatasets/GrailQA_v1.0/grailqa_v1.0_test_public.json
+      format: grailqa
+      role: inference_only
+      sha256: 0aeff2748117e8100b33eaa9619b433026df917b3e17eb80c23fc4ef5c7db528
+      sample_count: 13231
+      formal_query_access: false
+      answer_access: false
